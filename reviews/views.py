@@ -1,6 +1,3 @@
-from django.shortcuts import render
-
-# Create your views here.
 # reviews/views.py
 
 from rest_framework.generics import RetrieveUpdateDestroyAPIView, ListCreateAPIView, get_object_or_404

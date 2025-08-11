@@ -1,9 +1,14 @@
-# reviews/tests.py
+#reviews/tests.py
 
 from django.contrib.auth import get_user_model
 from django.test import TestCase
+from rest_framework.test import APITestCase
+
 from restaurants.models import Restaurant
 from reviews.models import Review
+
+from django.urls import reverse
+
 
 class ReviewModelTest(TestCase):
     def setUp(self):
@@ -31,7 +36,6 @@ class ReviewModelTest(TestCase):
         self.assertEqual(review.user, self.data['user'])
         self.assertEqual(review.restaurant, self.data['restaurant'])
 
-#reviews/tests.py
 
 class ReviewAPIViewTestCase(APITestCase):
     def setUp(self):
